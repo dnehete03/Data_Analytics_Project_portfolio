@@ -81,7 +81,7 @@ Add numerical findings here after reviewing the dashboard with the required slic
 8. Dashboard Preview
 Add your dashboard screenshot to the repository and update the image filename below.
 ```md
-!\[Mobile Sales Dashboard](dashboard\_Dashboard Preview.png.png)
+![Mobile Sales Dashboard](./dashboard_Dashboard%20Preview.png.png)
 ```
 ---
 9. Power BI File
