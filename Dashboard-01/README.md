@@ -63,7 +63,7 @@ Click the image to open the Excel file.
 ---
 9. Excel File
 📂 Download the Excel Dashboard
-The workbook has 4 sheets:
+The workbook has 4 sheets: 
 Sheet	Description
 `Swiggy Data`	Raw dataset (197,430 rows, 13 columns)
 `Detail1`	Supporting detail table
